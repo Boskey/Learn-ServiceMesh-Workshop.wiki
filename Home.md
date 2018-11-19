@@ -1,5 +1,5 @@
 
-# Welcome to the Learn-ServiceMesh-Workshop wiki!**
+# Welcome to the Learn-ServiceMesh-Workshop wiki!
 
 The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Cloud PKS for the labs. VMware Cloud PKS already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VMware Cloud PKS. The clusters will be available 24 hours after the workshop if you need to continue working on them.
 
@@ -56,7 +56,7 @@ You can also interact with Kubernetes using the kubernetes dashboard if you pref
 
 ### 3. Login to VCP via vke CLI
 
-So far we have downloaded the vke CLI and kubectl CLI, now we will login to VKE via the CLI to fetch the access tokens needed to talk to the clusters hosted in VKE via Kubectl
+So far we have downloaded the vke CLI and kubectl CLI, now we will log in to VKE via the CLI to fetch the access tokens needed to talk to the clusters hosted in VKE via Kubectl
 
 Get access to the Organization ID and Refresh Tokens
 
@@ -85,7 +85,7 @@ Login using the Organization ID and Refresh Token
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
-You should now be able to interact with your cluster using kubectl, give kubectl a try , run below commands to see your cluster Pods and Services
+You should now be able to interact with your cluster using kubectl, give kubectl a try, run below commands to see your cluster Pods and Services
 
 * `kubectl get pods` - Fetches the pods currently deployed in the cluster.
 * `kubectl get svc` - Fetches the various services currently created in the cluster.
