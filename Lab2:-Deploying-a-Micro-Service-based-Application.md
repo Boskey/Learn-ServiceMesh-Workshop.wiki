@@ -9,7 +9,7 @@ Now that we have a Kubernetes cluster, let's look at the magic of Kubernetes by 
 3. MySQL DB: Stores Aircraft registration data from FAA
 4. Redis-server: Memory cache server to fetch data of Aircrafts currently airborne
 
-## Explore the YAML files that will be used for the deployments. For example look at the front-end deployment YAML file to see how many pods and replicas the deployment YAML has specified.
+### Explore the YAML files that will be used for the deployments. For example look at the front-end deployment YAML file to see how many pods and replicas the deployment YAML has specified.
 
 The deployment YAML for planespotter-frontend has specified 2 replica sets, hence post-deployment you should see two pods deployed for the frontend app. Similarly, take a note of the labels the frontend service has been allocated. These labels will be used to build the frontend  Virtual Service on the Istio Ingress Gateway when we expose the app. The traffic is routed via the Ingress gateway to the micro-services and eventually to application pods via labels, hence there is no need to mess with IP addresses, hostnames etc!
 
