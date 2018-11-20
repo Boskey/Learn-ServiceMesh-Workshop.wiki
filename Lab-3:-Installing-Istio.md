@@ -25,11 +25,18 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 
 ## Download Istio
 
-Downlaod Istio tar file for verson 1.02 from here: 
+* Downlaod Istio tar file for verson 1.02 from here: 
 
 [Download Istio tar File](https://github.com/istio/istio/releases/tag/1.0.2)
 
-untar/unztip file
+* untar/unztip file
 
 `cd path-to/istio-1.0.2/bin`
 `export PATH=$PWD:$PATH`
+
+* Download custom istio.yaml file for VMware Cloud PKS
+`cd _path-to_/istio-1.0.2`
+`mkdir yaml`
+`cd yaml`
+ For Mac, `curl -O https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
+For Linux, `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
