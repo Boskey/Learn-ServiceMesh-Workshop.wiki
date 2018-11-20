@@ -56,12 +56,15 @@ For Linux: `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Work
 `kubectl apply -f install/kubernetes/helm/istio/templates/crds.yaml`
 
 * Create a namespace for Istio.
+
 `kubectl create namespace istio-system `
 
 * Deploy Istio to your Smart Cluster.
+
 `kubectl apply -f yaml/istio.yaml`
 
 * Verify that the necessary services are deployed.
+
 `kubectl get svc -n istio-system`
 
 
