@@ -9,14 +9,16 @@ By now we have installed Istio control plane and its components on the Kubernete
 
 `kubectl get deployment -n planespotter -o yaml | istioctl kube-inject -f - | kubectl apply -f -`
 
-* Create the Plane Spotter Gateway.
+* Create the Plane Spotter Gateway and Virtual Service
 
-So far, all the planespotter services are accessible from within the cluster, to access planespotter app from outside the cluster we need to expose the service through a gateway. Since we want the application to be managed bu Istio as well, we use Istio Ingress gateway to publish the planespotter frontend service.
+So far, all the planespotter services are accessible from within the cluster, to access planespotter app from outside the cluster we need to expose the service through a gateway. Since we want the application to be managed bu Istio as well, we use Istio Ingress gateway to publish the planespotter frontend service. 
+
+**Virtual Services**: Istio uses a single Ingress gateway for all services that are part of a cluster. In order for Istio to know which service to route incoming traffic, we need to create a virtual service. A virtual service defines what type of traffic to forward to which service in the mesh. For example, foo.com/coffee needs to be routed to a different service than foo.com/tea. The below command will create both the Gateway and the virtual service. Go ahead and take a look at the yaml file to see how the services are defined.
 
 
 * Create planespotter-frontend gateway using Istio Ingress and a Virtual Service to allow incoming traffic to all the services.
 
 kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-ingress-gateway.yaml -n planespotter
 
-
+#*
 
