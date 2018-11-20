@@ -62,3 +62,6 @@ For Linux: `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Work
 
 * Verify that the necessary services are deployed.
 `kubectl get svc -n istio-system`
+
+
+With this, Istio has been configured and deployed on your Kubernetes cluster
