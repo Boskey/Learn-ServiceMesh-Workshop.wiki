@@ -8,3 +8,14 @@ By now we have installed Istio control plane and its components on the Kubernete
 * Enable Istio to inject Envoy Pods in Planespotter app
 
 `kubectl get deployment -n planespotter -o yaml | istioctl kube-inject -f - | kubectl apply -f -`
+
+* Create the Plane Spotter Gateway.
+
+So far, all the planespotter services are accessible from within the cluster, to access planespotter app from outside the cluster we need to expose the service through a gateway. Since we want the application to be managed bu Istio as well, we use Istio Ingress gateway to publish the planespotter frontend service.
+
+
+* Create planespotter-frontend gateway using Istio Ingress and a Virtual Service to allow incoming traffic to all the services.
+kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-ingress-gateway.yaml -n planespotter
+
+
+
