@@ -24,5 +24,13 @@ So far, all the planespotter services are accessible from within the cluster, to
 
 `kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-ingress-gateway.yaml -n planespotter`
 
-* Validate your deployment. 
+* Access Planespotter app
+
+The planespotter app is now accessible via the Istio Ingress Gateway, to access the app from your browser, determine the URL for the ingress gateway
+
+`kubectl get svc istio-ingressgateway -n istio-system | awk '{print $4}' | grep istio`
+
+Copy the URL from the output.
+
+To access the planespotter app, point your browser to the URL/index.html
 
