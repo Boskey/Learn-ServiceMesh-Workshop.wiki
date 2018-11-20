@@ -21,3 +21,15 @@ If you do not use any of the package managers used above, you can install Helm f
 
 `helm init`
 
+Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes cluster.
+
+## Download Istio
+
+Downlaod Istio tar file for verson 1.02 from here: 
+
+[Download Istio tar File](https://github.com/istio/istio/releases/tag/1.0.2)
+
+untar/unztip file
+
+`cd path-to/istio-1.0.2/bin`
+`export PATH=$PWD:$PATH`
