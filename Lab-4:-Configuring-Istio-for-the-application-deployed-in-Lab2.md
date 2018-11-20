@@ -15,6 +15,7 @@ So far, all the planespotter services are accessible from within the cluster, to
 
 
 * Create planespotter-frontend gateway using Istio Ingress and a Virtual Service to allow incoming traffic to all the services.
+
 kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-ingress-gateway.yaml -n planespotter
 
 
