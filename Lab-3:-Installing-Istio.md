@@ -38,5 +38,7 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 `cd _path-to_/istio-1.0.2`
 `mkdir yaml`
 `cd yaml`
- For Mac, `curl -O https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
-For Linux, `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
+
+For Mac: `curl -O https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
+
+For Linux: `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
