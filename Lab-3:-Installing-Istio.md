@@ -35,9 +35,13 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 `export PATH=$PWD:$PATH`
 
 * Download custom istio.yaml file for VMware Cloud PKS
+
 `cd _path-to_/istio-1.0.2`
+
 `mkdir yaml`
+
 `cd yaml`
+
 
 For Mac: `curl -O https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
 
