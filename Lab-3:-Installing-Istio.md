@@ -32,6 +32,7 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 * untar/unztip file
 
 `cd path-to/istio-1.0.2/bin`
+
 `export PATH=$PWD:$PATH`
 
 * Download custom istio.yaml file for VMware Cloud PKS
