@@ -46,3 +46,19 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 For Mac: `curl -O https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
 
 For Linux: `wget https://raw.githubusercontent.com/Boskey/Learn-ServiceMesh-Workshop/master/istio.yaml`
+
+
+* Use kubectl to install Istio's custom resource definitions.
+
+`cd path-to/istio-1.0.2`
+
+`kubectl apply -f install/kubernetes/helm/istio/templates/crds.yaml`
+
+* Create a namespace for Istio.
+`kubectl create namespace istio-system `
+
+* Deploy Istio to your Smart Cluster.
+`kubectl apply -f yaml/istio.yaml`
+
+* Verify that the necessary services are deployed.
+`kubectl get svc -n istio-system`
