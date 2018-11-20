@@ -6,4 +6,5 @@ By now we have installed Istio control plane and its components on the Kubernete
 
 `kubectl label namespace planespotter istio-injection=enabled`
 * Enable Istio to inject Envoy Pods in Planespotter app
+
 `kubectl get deployment -n planespotter -o yaml | istioctl kube-inject -f - | kubectl apply -f -`
