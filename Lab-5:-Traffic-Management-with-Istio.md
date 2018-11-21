@@ -24,6 +24,6 @@ The application is architected to have all styling /static files for the website
 
 * Enable CSS for the planespotter to be allowed access
 
-kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-virtualservice-css.yaml -n planespotter
+`kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-virtualservice-css.yaml -n planespotter`
 
 Now, refresh your web browser a couple of times to the frontend page, you will start seeing the CSS associater with the frontend.
