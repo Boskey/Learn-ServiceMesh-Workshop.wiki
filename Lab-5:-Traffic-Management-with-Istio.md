@@ -35,7 +35,7 @@ Lets say we want to update the frontend app and change the 'Contacts' page to 'F
 With the help of Istio Ingress gateway, Envoy Proxy and Kubernetes Services we can quickly deploy version 2 
 To do so, a couple of things to be kept in mind:
 
-1. Ensure that the Kubernetes deployment yaml for verion 2 has the same 'app' labels as version 1. This was Istio will  route traffic to the same Kubernetes Service ( frontend) and Kubernetes will forward the traffic to all the pods wether or not they are veriosn 1 or version 2 based on the 'app' label.
+1. Ensure that the Kubernetes deployment yaml for verion 2 has the same 'app' labels as version 1. This way Istio will route traffic to the same Kubernetes Service (frontend) and Kubernetes will forward the traffic to all the pods wether or not they are on veriosn 1 or version 2 based on the 'app' label.
 
 for e.g: 
 ~~~~
@@ -48,3 +48,25 @@ for e.g:
         tier: frontend
         version: v2
 ~~~~
+
+2. When version 2 of the frontend gets deployed, ensure that the pods have sidecar proxy deployed
+
+Let's begin by deploying version 2 of the frontend
+
+`kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/frontend-deployment-v2.yaml -n planespotter`
+
+Ensure you see both version one and version in the cluster
+
+`kubectl get pods -n planespotter`
+
+This will deploy the version 2 of the frontend app, however if you refresh your browser to the contacts page of the app you wont see version 2 being reflected there, this is because we havnt yet added the sidcar envoy proxy to the new deployment. 
+
+Using Istioctl deploy inject envoy proxy pods to version2 of the frontend.
+
+`kubectl apply -f <(istioctl kube-inject -f https://raw.githubusercontent.com/istio/istio/release-1.0/samples/bookinfo/platform/kube/bookinfo.yaml) -n planespotter`
+
+
+Now refresh your browser to the application URL (ingress_URL/contacts.html) a couple of times, after a couple of tries you should start seeing 'Feedback' page as part of the verion 2 update . Refresh the page once more and you will see 'Contacts' page as well.
+
+
+
