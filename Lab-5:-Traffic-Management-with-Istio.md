@@ -38,11 +38,13 @@ To do so, a couple of things to be kept in mind:
 1. Ensure that the Kubernetes deployment yaml for verion 2 has the same 'app' labels as version 1. This was Istio will  route traffic to the same Kubernetes Service ( frontend) and Kubernetes will forward the traffic to all the pods wether or not they are veriosn 1 or version 2 based on the 'app' label.
 
 for e.g: 
-    `   matchLabels:`
-       `app: planespotter-frontend`
-      `template:`
-        `metadata:`
-          `labels:`
-            `app: planespotter-frontend`
-            `tier: frontend`
-            `version: v2`
+~~~~
+ matchLabels:
+      app: planespotter-frontend
+  template:
+    metadata:
+      labels:
+        app: planespotter-frontend
+        tier: frontend
+        version: v2
+~~~~
