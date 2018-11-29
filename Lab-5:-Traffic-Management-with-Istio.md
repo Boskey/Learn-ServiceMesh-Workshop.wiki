@@ -68,5 +68,6 @@ Using Istioctl deploy inject envoy proxy pods to version2 of the frontend.
 
 Now refresh your browser to the application URL (ingress_URL/contacts.html) a couple of times, after a couple of tries you should start seeing 'Feedback' page as part of the verion 2 update . Refresh the page once more and you will see 'Contacts' page as well.
 
+## Managing 70/30 traffic
 
-
+Lets say for some reason, you want 70% of the traffic to go to version 1 of the frontend and 30% to version 2. We can do that by editing the virtual services
