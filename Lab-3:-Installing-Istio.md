@@ -1,6 +1,6 @@
 # Install Istio
 
-Istio is a very popular service mesh control plane software, its an opensource software. The deployment of Istio will deploy control plane elements needed to manage a service mesh as well as the data plane elements like Envoy.
+Istio is a very popular service mesh control plane software, it's an opensource software. The deployment of Istio will deploy control plane elements needed to manage a service mesh as well as the data plane elements like Envoy.
 
 ### Prerequisites
 * Install and Initialize Helm, Istio has a standard Helm chart that we will use ( we will change some of the nordports defined in the standard chart to map to the ones VMware Cloud PKS allows)
@@ -25,7 +25,7 @@ Note: Helm will take a couple of minutes to initialize Tiller in Kubernetes clus
 
 ## Download Istio
 
-* Downlaod Istio tar file for verson 1.02 from here: 
+* Download Istio tar file for version 1.02 from here for your OS:
 
 [Download Istio tar File](https://github.com/istio/istio/releases/tag/1.0.2)
 
