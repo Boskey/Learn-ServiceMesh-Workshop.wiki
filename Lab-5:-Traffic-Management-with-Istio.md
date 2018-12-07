@@ -59,13 +59,6 @@ Ensure you see both version one and version in the cluster
 
 `kubectl get pods -n planespotter`
 
-This will deploy the version 2 of the frontend app, however, if you refresh your browser to the contacts page of the app you won't see version 2 being reflected there, this is because we haven't yet added the sidecar envoy proxy to the new deployment. 
-
-Using Istioctl deploy inject envoy proxy pods to version2 of the frontend.
-
-`kubectl apply -f <(istioctl kube-inject -f https://raw.githubusercontent.com/istio/istio/release-1.0/samples/bookinfo/platform/kube/bookinfo.yaml) -n planespotter`
-
-
 Now refresh your browser to the application URL (ingress_URL/contacts.html) a couple of times, after a couple of tries, you should start seeing 'Feedback' page as part of the version 2 update. Refresh the page once more and you will see the 'Contacts' page as well.
 
 ## Managing 80/20 traffic
