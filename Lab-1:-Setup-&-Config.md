@@ -1,7 +1,7 @@
 
 # Welcome to the Learn-ServiceMesh-Workshop wiki!
 
-The wiki has instructions for the Hands on exercises that will be conducted during the Workshop. We will be using VMware Cloud PKS for the labs. VMware Cloud PKS already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VMware Cloud PKS. The clusters will be available 24 hours after the workshop if you need to continue working on them.
+The wiki has instructions for the Hands-on exercises that will be conducted during the Workshop. We will be using VMware Cloud PKS for the labs. VMware Cloud PKS already has Kubernetes clusters pre-provisioned for this workshop. You have been assigned to a pre-provisioned cluster in VMware Cloud PKS. The clusters will be available 24 hours after the workshop if you need to continue working on them.
 
 ## Setup/Configuration
 
@@ -14,7 +14,7 @@ The wiki has instructions for the Hands on exercises that will be conducted duri
 ### 2. Download VMware Cloud PKS (VCP) CLI and Kubectl
 The VCP CLI will help us interact with the platform, fetch us the tokens needed to get authenticated access to the Kubernetes cluster
 
-***Note: VMware Cloud PKS (VCP) was formarly called VMware Kubernetes Engine(VKE). We are working through changes, you might still see 'VKE' used in the CLI and the URL to the service***
+***Note: VMware Cloud PKS (VCP) was formerly called VMware Kubernetes Engine(VKE). We are working through changes, you might still see 'VKE' used in the CLI and the URL to the service***
 
 #### Procedure
 1. In a browser, launch the VMware Cloud Services console.
@@ -61,7 +61,7 @@ So far we have downloaded the vke CLI and kubectl CLI, now we will log in to VKE
 Get access to the Organization ID and Refresh Tokens
 
 1.  Go back to the VCP web interface
-Click on 'Developer Center' and click the Overview tab, once there you will see the CLI to login to VKE with the organization ID , copy the entire command like and store it in a note pad.
+Click on 'Developer Center' and click the Overview tab, once there you will see the CLI to login to VKE with the organization ID, copy the entire command line and store it in a note pad.
 
 2. On the same page, click on 'Get your Refresh Token', this will redirect the browser to the 'My Accounts' page and you will see your OAuth Refresh Token, copy the token. If there is no token click "Generate Key" and copy it.
  Save the 'refresh token' 
@@ -81,7 +81,7 @@ Login using the Organization ID and Refresh Token
 
 3.  Fetch Kubectl auth for your cluster, **replace <your-cluster-name> with the name of the cluster assigned to you in the command below**
 
-`vke cluster merge-kubectl-auth <your-cluster-name>`
+`vke cluster auth setup <your-cluster-name>`
 
 ### 5. Access Kubernetes Cluster via Kubectl 
 
