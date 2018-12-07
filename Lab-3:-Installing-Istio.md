@@ -3,7 +3,7 @@
 Istio is a very popular service mesh control plane software, its an opensource software. The deployment of Istio will deploy control plane elements needed to manage a service mesh as well as the data plane elements like Envoy.
 
 ### Prerequisites
-* Install and Initialize Helm, Istio has a standard Helm chart that we will use for Istio ( we will change some of the nordports defined in the standard chart to map to the ones VMware Cloud PKS allows)
+* Install and Initialize Helm, Istio has a standard Helm chart that we will use ( we will change some of the nordports defined in the standard chart to map to the ones VMware Cloud PKS allows)
 
 * To install Helm
 On MacOS,
