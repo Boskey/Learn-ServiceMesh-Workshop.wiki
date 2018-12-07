@@ -9,7 +9,7 @@ By now we have installed Istio control plane and its components on the Kubernete
 
 `kubectl get deployment -n planespotter -o yaml | istioctl kube-inject -f - | kubectl apply -f -`
 
-To ensure Envoy Proxy is deployed with Planespotter app, check the number of pods of the planespotter deployment. You should see 2/2 pods in column 'READY' for each of the planespotter app deployments
+To ensure Envoy Proxy is deployed with Planespotter app, check the number of pods of the planespotter deployment. You should see 2/2 pods in column 'READY' for each of the planespotter app and frontend pods.
 
 `kubectl get pods -n planespotter`
 
