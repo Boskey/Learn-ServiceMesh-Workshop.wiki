@@ -18,5 +18,9 @@ Jaeger and its components are already deployed in the cluster under the namespac
 
 * On the Jaeger home page, select istio-ingresgateway from the dropdown list in services, select all for 'operations' and select last hour for lookback and hit 'Find Traces'
 
-You will see the HTTP requests you were accessing, along with a full trace of spans the request went through 
+You will see the HTTP requests you were accessing, along with a full trace of spans the request went through.
+select one of the requests to expand and see more details, errors, logs, return status etc.
+
+
+
 
