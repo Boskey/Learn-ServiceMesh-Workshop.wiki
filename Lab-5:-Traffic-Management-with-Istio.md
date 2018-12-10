@@ -61,38 +61,5 @@ Ensure you see both version one and version in the cluster
 
 Now refresh your browser to the application URL (ingress_URL/contacts.html) a couple of times, after a couple of tries, you should start seeing 'Feedback' page as part of the version 2 update. Refresh the page once more and you will see the 'Contacts' page as well.
 
-## Managing 80/20 traffic
-
-Let's say for some reason, you want 80% of the traffic to go to version 1 of the frontend and 20% to version 2. We can do that by adding a virtual service like below. We already have defined destination rules during the creation of the ingress gateway, the below service will route traffic to the planespotter-frontend, notice the host here mentione the planespotter-frontend service.
-
-~~~~
-apiVersion: networking.istio.io/v1alpha3
-kind: VirtualService
-metadata:
-  name: planespotter-frontend8020
-spec:
-  hosts:
-  - planespotter-frontend
-  http:
-  - route:
-    - destination:
-        host: planespotter-frontend
-        subset: v2
-      weight: 20
-    - destination:
-        host: planespotter-frontend
-        subset: v1
-      weight: 80
-~~~~
-
-Apply the new virtual service
-
-`kubectl apply -f https://raw.githubusercontent.com/Boskey/planespotter/master/kubernetes/planespotter-frontend-80-20.yaml -n planespotter`
-
-Ensure the service is created 
-
-`kubectl get virtualservices -n planespotter`
-
-Now refresh your browser a couple of times, you will notice v1 of the frontend (which is the Contacts page) visible more version 2 ( which is the feedback page)
 
 
