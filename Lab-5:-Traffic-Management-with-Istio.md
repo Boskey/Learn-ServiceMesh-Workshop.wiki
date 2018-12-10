@@ -59,7 +59,7 @@ Ensure you see both version one and version in the cluster
 
 `kubectl get pods -n planespotter`
 
-Now refresh your browser to the application URL (ingress_URL/contacts.html) a couple of times, after a couple of tries, you should start seeing 'Feedback' page as part of the version 2 update. Refresh the page once more and you will see the 'Contacts' page as well.
+Now refresh your browser to the application URL (ingress_URL/contact.html) a couple of times, after a couple of tries, you should start seeing 'Feedback' page as part of the version 2 update. Refresh the page once more and you will see the 'Contacts' page as well.
 
 
 
